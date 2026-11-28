@@ -52,6 +52,8 @@ Real-cube demo (hand-moved cube, ZED view cropped to the table):
 |---|---|---|
 | ![P](data/media/final/shots/demo_P_08s_crop.jpg) | ![LQR raw](data/media/final/shots/demo_LQR_raw_08s_crop.jpg) | ![LQR KF](data/media/final/shots/demo_LQR_KF_08s_crop.jpg) |
 
+**Videos** (real robot, ~30 s each): [main side-by-side demo of the 3 methods](https://github.com/BeibarsY/kinova-cube-tracking-lqr-kalman/releases/download/v1.0/demo_3methods.mp4); all videos (ZED, wrist camera, tracker window) are in the [v1.0 release](https://github.com/BeibarsY/kinova-cube-tracking-lqr-kalman/releases/tag/v1.0).
+
 The full report is in [`robt615_report_overleaf-1.pdf`](robt615_report_overleaf-1.pdf).
 
 ## Project stages
@@ -78,8 +80,8 @@ data/media      figures, cropped demo shots, sim-vs-real comparisons
 logs/           console logs of calibration / identification / setup runs
 ```
 
-Not included because of size or privacy: raw run logs (`data/runs`, ~500 MB), calibration images,
-videos, and uncropped camera frames.
+Not included because of size or privacy: raw run logs (`data/runs`, ~500 MB), calibration images
+and uncropped camera frames. Videos are attached to the [v1.0 release](https://github.com/BeibarsY/kinova-cube-tracking-lqr-kalman/releases/tag/v1.0).
 
 ## Running
 
