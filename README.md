@@ -1,4 +1,4 @@
-# ROBT 615 Optimal Control: Kinova Gen3 Lite tracking a cube
+# Kinova Gen3 Lite Cube Tracking: Delay-Aware LQR with Kalman Filtering
 
 **Author:** Beibars Ybraiakhyn — Master's in Robotics, Nazarbayev University  
 **Course:** ROBT 615 Optimal Control and Estimation (Fall 2026), Instructor: Prof. Ton Duc Do
