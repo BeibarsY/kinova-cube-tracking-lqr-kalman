@@ -1,5 +1,8 @@
 # ROBT 615 Optimal Control: Kinova Gen3 Lite tracking a cube
 
+**Author:** Beibars Ybraiakhyn — Master's in Robotics, Nazarbayev University  
+**Course:** ROBT 615 Optimal Control and Estimation (Fall 2026), Instructor: Prof. Ton Duc Do
+
 A Kinova Gen3 Lite arm keeps its gripper above a red cube that is moved around a table. A side ZED
 camera detects the cube, and the arm is driven with Cartesian velocity (twist) commands at 40 Hz.
 Height is held constant, so x and y are the only controlled axes.
