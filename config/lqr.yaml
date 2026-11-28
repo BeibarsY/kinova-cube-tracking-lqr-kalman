@@ -1,0 +1,260 @@
+Ts: 0.025
+weights:
+  e_max_mm: 3
+  rho: 0.0
+  w_max: 0.05
+  u_max: 0.05
+  Q_e: 111111.11111111111
+  Q_w: 0.0
+  R: 399.99999999999994
+gain:
+  x:
+  - 14.613932045620228
+  - 1.4224804192444067
+  - 0.25869237191214767
+  - 0.2813269692972601
+  - 0.09411818551594456
+  y:
+  - 14.77689178602082
+  - 1.8274488182629234
+  - 0.2378706643465527
+  - 0.25870338044656316
+  - 0.14183029137234437
+closed_loop_poles:
+  x:
+  - 0j
+  - (-0+0j)
+  - (-0-0j)
+  - (0.7807+0.1452j)
+  - (0.7807-0.1452j)
+  y:
+  - 0j
+  - (-0+0j)
+  - (-0-0j)
+  - (0.815+0.1343j)
+  - (0.815-0.1343j)
+vmax_first_runs: 0.05
+vmax_max: 0.08
+P_baseline_kp: 6.0
+sim_results_nominal:
+  LQR+KF (delay model):
+    slow_circle:
+      rms_mm: 1.1671359109467618
+      max_mm: 5.609725324257075
+      lag_ms: 10.0
+      rms_after_lag_mm: 1.1439841147037173
+      u_rms_cm_s: 3.1458327940534345
+      du_rms_cm_s2: 57.56847670413651
+      sat_pct: 3.0
+    slow_line:
+      rms_mm: 3.5921634543991163
+      max_mm: 10.96269790118846
+      lag_ms: 55.0
+      rms_after_lag_mm: 3.2117767812707783
+      u_rms_cm_s: 3.498148511276934
+      du_rms_cm_s2: 58.57173920124335
+      sat_pct: 18.5
+    med_circle:
+      rms_mm: 4.088864463340285
+      max_mm: 12.409082658933759
+      lag_ms: 25.0
+      rms_after_lag_mm: 3.8056079288858733
+      u_rms_cm_s: 6.473728713198068
+      du_rms_cm_s2: 57.64837539227957
+      sat_pct: 7.5
+    med_line:
+      rms_mm: 13.700926091905234
+      max_mm: 23.857348608373112
+      lag_ms: 170.0
+      rms_after_lag_mm: 8.572501040542903
+      u_rms_cm_s: 7.404327774330587
+      du_rms_cm_s2: 71.57413143227176
+      sat_pct: 69.54545454545455
+    step:
+      rms_mm: 31.82941498086215
+      max_mm: 79.97407290596814
+      lag_ms: 800.0
+      rms_after_lag_mm: 15.218875602451492
+      u_rms_cm_s: 2.9107780826632577
+      du_rms_cm_s2: 53.73283945446347
+      sat_pct: 30.5
+      settle_s: 1.7200000000000002
+      overshoot_mm: 0.33605872864324315
+  LQR raw (delay model):
+    slow_circle:
+      rms_mm: 1.4169286541068107
+      max_mm: 5.64522349310111
+      lag_ms: 35.0
+      rms_after_lag_mm: 0.941795032458872
+      u_rms_cm_s: 3.139435607583895
+      du_rms_cm_s2: 60.62238608316319
+      sat_pct: 2.5
+    slow_line:
+      rms_mm: 3.4230952814180644
+      max_mm: 10.399268062798026
+      lag_ms: 70.0
+      rms_after_lag_mm: 2.6747858334582992
+      u_rms_cm_s: 3.452102162157908
+      du_rms_cm_s2: 60.229439546273134
+      sat_pct: 17.0
+    med_circle:
+      rms_mm: 4.335847618187893
+      max_mm: 12.486574829259869
+      lag_ms: 50.0
+      rms_after_lag_mm: 3.1689660015536645
+      u_rms_cm_s: 6.405718518956512
+      du_rms_cm_s2: 65.13034734343834
+      sat_pct: 10.909090909090908
+    med_line:
+      rms_mm: 12.720374758058169
+      max_mm: 22.121491275943992
+      lag_ms: 165.0
+      rms_after_lag_mm: 7.5773964873436865
+      u_rms_cm_s: 7.245138789086149
+      du_rms_cm_s2: 71.38696838761899
+      sat_pct: 62.272727272727266
+    step:
+      rms_mm: 30.75825527756401
+      max_mm: 79.98055199029834
+      lag_ms: 800.0
+      rms_after_lag_mm: 14.044042117900176
+      u_rms_cm_s: 2.9243644131620137
+      du_rms_cm_s2: 56.59847569059037
+      sat_pct: 30.0
+      settle_s: 1.665
+      overshoot_mm: 0.3572098636308585
+  LQR+KF, no delay in model:
+    slow_circle:
+      rms_mm: 1.1035801062425736
+      max_mm: 5.751944884827683
+      lag_ms: 5.0
+      rms_after_lag_mm: 1.0897842542528302
+      u_rms_cm_s: 3.111990019435764
+      du_rms_cm_s2: 54.10738045089888
+      sat_pct: 3.166666666666667
+    slow_line:
+      rms_mm: 3.6111152025276425
+      max_mm: 10.885645034918936
+      lag_ms: 50.0
+      rms_after_lag_mm: 3.2659240960220535
+      u_rms_cm_s: 3.4922893441500276
+      du_rms_cm_s2: 55.153176027286285
+      sat_pct: 20.333333333333332
+    med_circle:
+      rms_mm: 3.820805764356757
+      max_mm: 12.597613509998837
+      lag_ms: 20.0
+      rms_after_lag_mm: 3.6591596951439747
+      u_rms_cm_s: 6.423830987703924
+      du_rms_cm_s2: 54.14271037560292
+      sat_pct: 9.318181818181818
+    med_line:
+      rms_mm: 13.676259198814584
+      max_mm: 24.728496931850387
+      lag_ms: 165.0
+      rms_after_lag_mm: 8.783214707502252
+      u_rms_cm_s: 7.3989612129484374
+      du_rms_cm_s2: 67.74861486687213
+      sat_pct: 73.63636363636363
+    step:
+      rms_mm: 31.79662719377082
+      max_mm: 79.99320154412571
+      lag_ms: 800.0
+      rms_after_lag_mm: 15.184745929797561
+      u_rms_cm_s: 2.981178835621847
+      du_rms_cm_s2: 50.291764241760305
+      sat_pct: 31.0
+      settle_s: 1.7149999999999999
+      overshoot_mm: 2.627125170231781
+  LQR+KF, no feedforward:
+    slow_circle:
+      rms_mm: 6.406585964259393
+      max_mm: 6.98432407025417
+      lag_ms: 215.0
+      rms_after_lag_mm: 0.37428433579444814
+      u_rms_cm_s: 2.8646140821943162
+      du_rms_cm_s2: 15.665176347713967
+      sat_pct: 0.0
+    slow_line:
+      rms_mm: 5.944521946891213
+      max_mm: 6.559861851543279
+      lag_ms: 205.0
+      rms_after_lag_mm: 0.167360471957412
+      u_rms_cm_s: 2.9470211696239734
+      du_rms_cm_s2: 21.28994457985741
+      sat_pct: 0.0
+    med_circle:
+      rms_mm: 12.79095304726076
+      max_mm: 13.834229360863477
+      lag_ms: 215.0
+      rms_after_lag_mm: 0.7396492529301436
+      u_rms_cm_s: 5.821378259554185
+      du_rms_cm_s2: 19.31588942742303
+      sat_pct: 0.45454545454545453
+    med_line:
+      rms_mm: 11.604253154419528
+      max_mm: 13.386856797687399
+      lag_ms: 205.0
+      rms_after_lag_mm: 0.4519464469259185
+      u_rms_cm_s: 6.0339923634466714
+      du_rms_cm_s2: 46.415080571415515
+      sat_pct: 10.0
+    step:
+      rms_mm: 31.941707996160627
+      max_mm: 80.03175945029753
+      lag_ms: 800.0
+      rms_after_lag_mm: 15.309527693327666
+      u_rms_cm_s: 2.787400599499041
+      du_rms_cm_s2: 20.829414494481746
+      sat_pct: 30.5
+      settle_s: 1.7240000000000002
+      overshoot_mm: 0.23948468671473877
+  P raw (Kp=15.0):
+    slow_circle:
+      rms_mm: 3.6195844123128222
+      max_mm: 6.892114450929696
+      lag_ms: 100.0
+      rms_after_lag_mm: 2.0713189478394884
+      u_rms_cm_s: 3.992933185597663
+      du_rms_cm_s2: 29.246692132250324
+      sat_pct: 33.5
+    slow_line:
+      rms_mm: 4.653225237551689
+      max_mm: 11.606919330521873
+      lag_ms: 130.0
+      rms_after_lag_mm: 2.678811448715931
+      u_rms_cm_s: 3.7102711453208417
+      du_rms_cm_s2: 27.88182210018155
+      sat_pct: 38.5
+    med_circle:
+      rms_mm: 6.739816840844403
+      max_mm: 14.28613798132947
+      lag_ms: 100.0
+      rms_after_lag_mm: 2.8094628936014256
+      u_rms_cm_s: 6.570052739579064
+      du_rms_cm_s2: 35.35798741643407
+      sat_pct: 31.363636363636367
+    med_line:
+      rms_mm: 12.95830610596357
+      max_mm: 23.269434845770828
+      lag_ms: 190.0
+      rms_after_lag_mm: 6.337644779653342
+      u_rms_cm_s: 7.095499328269203
+      du_rms_cm_s2: 48.66202207612258
+      sat_pct: 67.95454545454545
+    step:
+      rms_mm: 30.867914295704676
+      max_mm: 80.12227325329745
+      lag_ms: 800.0
+      rms_after_lag_mm: 14.318274600816121
+      u_rms_cm_s: 4.454971599254732
+      du_rms_cm_s2: 35.16673606059146
+      sat_pct: 63.0
+      settle_s: 2.027
+      overshoot_mm: 6.012700094957607
+note: plant = stage-2 'moving' FOPDT; sim includes camera latency/noise, KF, 5-10
+  Hz ripple, 100 ms start-from-rest delay, |u| saturation
+P_baseline_note: 'user-approved 2026-11-26: Kp=6 (robot runs Kp 4: 5.3 mm, Kp 15:
+  5.7 mm + 1.3 Hz limit cycle, 74% sat; sim on 4 recorded paths: Kp 6 within 0.5 mm
+  of best, sat <=9%)'
+stage5_lqr_emax_mm: 8.0

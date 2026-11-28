@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large raw data (hundreds of MB) - kept locally only
+data/runs/
+data/calib/
+data/media/real_cube_3methods.mp4
+data/media/slides/
+data/media/sim_vs_real/*.mp4
+data/media/final/videos/
+*.mp4
+
+# Uncropped shots may show faces - only *_crop.jpg are published
+data/media/final/shots/*.jpg
+!data/media/final/shots/*_crop.jpg
+
+# Submission bundle (duplicate of the repo + zip)
+submission/

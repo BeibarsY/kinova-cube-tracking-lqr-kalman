@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/calib_homography.py", line 224, in <module>
+    main()
+  File "/home/robot/robt615-optimal-control/scripts/calib_homography.py", line 159, in main
+    k = cv2.waitKeyEx(15)
+        ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+FATAL: exception not rethrown

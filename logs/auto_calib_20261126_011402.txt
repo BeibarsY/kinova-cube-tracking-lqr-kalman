@@ -1,0 +1,48 @@
+arm state: ARMSTATE_SERVOING_READY
+grid centre (0.418, -0.030); points: [(0.24, 0.11, 0.22), (0.24, 0.0, 0.22), (0.24, -0.12, 0.22), (0.33, -0.17, 0.22), (0.33, -0.03, 0.22), (0.33, 0.11, 0.22), (0.42, 0.11, 0.22), (0.42, 0.0, 0.22), (0.42, -0.14, 0.22)]
+start tool (0.4185, -0.0305, 0.2177)
+theta=(180.0, 0.0, 0.0) max|dq|=46.7 deg; path z [0.218, 0.229] x [0.240, 0.418] y [-0.030, 0.110]
+path check OK; duration 17.5 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 18.7 s, max joint speed 8.5 deg/s; final (0.2391, 0.1097, 0.2191) theta=(179.9, 0.2, 0.1) err 1.3 mm
+пара 1 записана: пиксель (638, 510) -> (+0.249, +0.104)
+start tool (0.2393, 0.1097, 0.2192)
+theta=(180.0, 0.0, 0.0) max|dq|=25.7 deg; path z [0.219, 0.220] x [0.239, 0.246] y [-0.000, 0.110]
+path check OK; duration 9.6 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 10.6 s, max joint speed 10.1 deg/s; final (0.2392, -0.0002, 0.2193) theta=(-0.0, 179.8, 180.0) err 1.0 mm
+пара 2 записана: пиксель (587, 430) -> (+0.254, +0.006)
+start tool (0.2393, -0.0001, 0.2193)
+theta=(180.0, 0.0, 0.0) max|dq|=25.4 deg; path z [0.219, 0.220] x [0.239, 0.247] y [-0.120, -0.000]
+path check OK; duration 9.5 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 10.4 s, max joint speed 11.6 deg/s; final (0.2395, -0.1196, 0.2193) theta=(-180.0, 0.1, 0.1) err 0.9 mm
+пара 3 записана: пиксель (541, 354) -> (+0.255, -0.107)
+start tool (0.2394, -0.1198, 0.2193)
+theta=(180.0, 0.0, 0.0) max|dq|=27.9 deg; path z [0.219, 0.224] x [0.239, 0.330] y [-0.170, -0.120]
+path check OK; duration 10.5 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 11.4 s, max joint speed 8.3 deg/s; final (0.3293, -0.17, 0.219) theta=(0.1, 179.8, 180.0) err 1.3 mm
+пара 4 записана: пиксель (460, 347) -> (+0.334, -0.148)
+start tool (0.3293, -0.1699, 0.219)
+theta=(180.0, 0.0, 0.0) max|dq|=21.2 deg; path z [0.219, 0.220] x [0.329, 0.337] y [-0.170, -0.030]
+path check OK; duration 7.9 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 8.8 s, max joint speed 9.9 deg/s; final (0.3292, -0.0299, 0.2192) theta=(180.0, 0.2, 0.1) err 1.2 mm
+пара 5 записана: пиксель (496, 428) -> (+0.335, -0.031)
+start tool (0.3292, -0.03, 0.2192)
+theta=(180.0, 0.0, 0.0) max|dq|=24.0 deg; path z [0.219, 0.220] x [0.329, 0.337] y [-0.030, 0.110]
+path check OK; duration 9.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 9.9 s, max joint speed 9.9 deg/s; final (0.3294, 0.1097, 0.2188) theta=(179.9, 0.2, 0.0) err 1.3 mm
+пара 6 записана: пиксель (544, 545) -> (+0.341, +0.098)
+start tool (0.3294, 0.1096, 0.219)
+theta=(180.0, 0.0, 0.0) max|dq|=32.1 deg; path z [0.219, 0.223] x [0.329, 0.420] y [0.110, 0.111]
+path check OK; duration 12.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 13.0 s, max joint speed 10.0 deg/s; final (0.4192, 0.1097, 0.2186) theta=(-0.1, 179.7, 180.0) err 1.6 mm
+пара 7 записана: пиксель (433, 588) -> (+0.433, +0.093)
+start tool (0.4192, 0.1097, 0.2187)
+theta=(180.0, 0.0, 0.0) max|dq|=14.9 deg; path z [0.219, 0.220] x [0.419, 0.423] y [-0.000, 0.110]
+path check OK; duration 5.6 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 6.4 s, max joint speed 10.8 deg/s; final (0.4193, -0.0005, 0.219) theta=(180.0, 0.2, 0.0) err 1.3 mm
+пара 8 записана: пиксель (414, 480) -> (+0.419, -0.006)
+start tool (0.4193, -0.0002, 0.2189)
+theta=(180.0, 0.0, 0.0) max|dq|=18.1 deg; path z [0.219, 0.220] x [0.419, 0.426] y [-0.140, -0.000]
+path check OK; duration 6.8 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 7.6 s, max joint speed 10.1 deg/s; final (0.4195, -0.1401, 0.2187) theta=(0.0, 179.8, 180.0) err 1.4 mm
+пара 9 записана: пиксель (384, 374) -> (+0.415, -0.138)
+homography saved to /home/robot/robt615-optimal-control/config/homography.yaml

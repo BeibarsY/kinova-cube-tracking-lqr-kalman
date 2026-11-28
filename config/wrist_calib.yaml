@@ -1,0 +1,19 @@
+J_px_per_m:
+- - -313.5587247338943
+  - -2108.6138064237916
+- - -2031.257234978227
+  - 155.41319190542362
+p0_px:
+- 371.8113473920624
+- 364.9360472900127
+tool_z_m: 0.2188
+model: p = J R(-psi) (cube - tool) + p0 ; cube = tool + R(psi) inv(J) (p - p0); psi
+  = commanded theta_z
+mm_per_px: 0.4805
+residual_rms_px: 2.794
+residual_max_px: 5.846
+n_obs: 13
+cube_fit_xy:
+- 0.41443
+- -0.03473
+saved: '2026-11-26 01:12:32'

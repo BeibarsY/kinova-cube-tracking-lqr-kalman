@@ -1,0 +1,9 @@
+motion_to_frame_s: 0.0133
+x_half_s: 0.0167
+y_half_s: 0.0152
+detector_ms_median: 5.4
+camera_fps: 45.3
+total_vision_delay_s: 0.0187
+method: template-tracked gripper in ZED vs 250 Hz encoders, LS over delay
+source: camdelay_20261126_014626
+saved: '2026-11-26 01:47:36'

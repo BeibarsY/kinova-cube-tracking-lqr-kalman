@@ -1,0 +1,2 @@
+duration reached
+saved /home/robot/robt615-optimal-control/data/runs/20261126_021258_lqr_kf_dry_moving_virtual: 11704 control ticks (period mean 25.0 ms, max 34.4 ms), 14793 frames; fault: None

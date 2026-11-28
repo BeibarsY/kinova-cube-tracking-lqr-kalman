@@ -1,0 +1,19 @@
+arm state: ARMSTATE_SERVOING_READY
+start tool (0.3393, -0.0199, 0.2192)
+IK theta=(180.0, 0.0, 0): no solution (Server error name=ERROR_DEVICE, sub name=METHOD_FAILED => IK solution found but )
+theta=(180.0, 0.0, -135) max|dq|=0.1 deg; path z [0.219, 0.220] x [0.339, 0.340] y [-0.020, -0.020]
+path check OK; duration 3.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 0.6 s, max joint speed 0.0 deg/s; final (0.3393, -0.0199, 0.2192) theta=(-0.1, -179.9, 45.0) err 1.1 mm
+cube estimate jumped 140 mm in one tick -> treated as lost
+cube estimate jumped 144 mm in one tick -> treated as lost
+cube lost at t=15.10 s -> stop
+cube back -> resume
+cube estimate jumped 142 mm in one tick -> treated as lost
+cube lost at t=24.65 s -> stop
+cube back -> resume
+cube estimate jumped 163 mm in one tick -> treated as lost
+cube lost at t=29.38 s -> stop
+cube estimate jumped 168 mm in one tick -> treated as lost
+cube back -> resume
+duration reached
+saved /home/robot/robt615-optimal-control/data/runs/20261126_045631_p_raw_demo_p_raw_slow_circle: 7432 control ticks (period mean 25.3 ms, max 48.5 ms), 7880 frames; fault: None

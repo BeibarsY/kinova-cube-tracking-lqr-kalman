@@ -1,0 +1,23 @@
+=== One BaseCyclic feedback packet (TCP) ===
+joint  position[deg]  velocity[deg/s]  torque[Nm]  current_motor[A]
+    1        348.389            0.003      -0.007             0.035
+    2          3.791            0.000       0.046            -0.021
+    3        161.906            0.004      -0.062             0.052
+    4         87.036            0.004      -0.013             0.024
+    5         18.737           -0.013      -0.110             0.190
+    6        353.985           -0.006      -0.013             0.024
+tool_pose_x = 0.0900 m
+tool_pose_y = 0.0254 m
+tool_pose_z = 0.0596 m
+(tool_pose_theta_x/y/z = -1.43, -177.01, 177.22 deg)
+
+=== TCP: 500 RefreshFeedback() in a row ===
+  rate      : 40.0 Hz  (total 12.504 s)
+  period ms : mean 25.01, median 25.02, p95 28.59, max 29.15
+  unique frame_id: 1 / 500
+
+=== UDP: 500 RefreshFeedback() in a row ===
+  rate      : 821.5 Hz  (total 0.609 s)
+  period ms : mean 1.22, median 1.17, p95 1.56, max 1.81
+  unique frame_id: 1 / 500
+

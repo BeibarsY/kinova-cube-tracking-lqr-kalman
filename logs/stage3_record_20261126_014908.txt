@@ -1,0 +1,2 @@
+recording started
+saved /home/robot/robt615-optimal-control/data/kalman/cube_20261126_015101.csv: 2737 frames, 45.6 fps, seen 99.5%

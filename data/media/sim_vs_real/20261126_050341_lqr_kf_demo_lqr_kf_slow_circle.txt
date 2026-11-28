@@ -1,0 +1,2 @@
+20261126_050341_lqr_kf_demo_lqr_kf_slow_circle: LQR + Kalman filter, e_max 8 mm, vmax 5 cm/s, segment 30.0 s, cube speed median 4.5 cm/s
+  RMS error (t>2 s): simulation 8.2 mm, real robot 8.0 mm; saturated: sim 63%, real 65%

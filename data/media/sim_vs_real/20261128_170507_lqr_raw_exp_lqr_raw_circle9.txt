@@ -1,0 +1,2 @@
+20261128_170507_lqr_raw_exp_lqr_raw_circle9: LQR (raw camera), e_max 8 mm, vmax 5 cm/s, segment 40.0 s, cube speed median 3.7 cm/s
+  RMS error (t>2 s): simulation 104.7 mm, real robot 111.3 mm; saturated: sim 59%, real 54%

@@ -1,0 +1,15 @@
+# ZED 2 on the side pole, UVC (no SDK): side-by-side frame, LEFT half used.
+device: /dev/v4l/by-id/usb-Technologies__Inc._ZED_2-video-index0
+width: 2560          # side-by-side -> left image 1280x720
+height: 720
+fps: 60              # 2560x720 supports 60/30/15 on USB 3
+
+# Red cube detection (HSV, OpenCV hue 0..179); values from kinova-memory (same cubes/foam).
+red_hue: [[0, 8], [170, 179]]
+s_min: 90
+v_min: 40
+min_area_px: 600     # cube on the foam ~2400 px at 1280x720
+max_area_px: 12000
+# Search only on the white foam: auto-segmented outline, 2026-11-26 after the camera/foam
+# were moved (scripts: see data/calib/newcam_foam.png), +3% margin.
+roi: [[744, 244], [810, 516], [293, 700], [288, 304]]

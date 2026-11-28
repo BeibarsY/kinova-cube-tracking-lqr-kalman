@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/stage0_twist_rate.py", line 101, in main
+    mode = base.GetServoingMode()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/robot/kinova-memory/.venv/lib/python3.12/site-packages/kortex_api/autogen/client_stubs/BaseClientRpc.py", line 1355, in GetServoingMode
+    result = future.result(options.getTimeoutInSecond())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+kortex_api.Exceptions.KServerException.KServerException: Server error name=ERROR_PROTOCOL_SERVER, sub name=UNSUPPORTED_SERVICE => Service not registered for service id: 2
+ 
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/stage0_twist_rate.py", line 159, in <module>
+    main()
+  File "/home/robot/robt615-optimal-control/scripts/stage0_twist_rate.py", line 145, in main
+    base.Stop()
+  File "/home/robot/kinova-memory/.venv/lib/python3.12/site-packages/kortex_api/autogen/client_stubs/BaseClientRpc.py", line 1117, in Stop
+    result = future.result(options.getTimeoutInSecond())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+kortex_api.Exceptions.KServerException.KServerException: Server error name=ERROR_PROTOCOL_SERVER, sub name=UNSUPPORTED_SERVICE => Service not registered for service id: 2
+ 
+

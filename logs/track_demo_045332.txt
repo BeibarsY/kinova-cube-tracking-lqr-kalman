@@ -1,0 +1,23 @@
+arm state: ARMSTATE_SERVOING_MANUALLY_CONTROLLED
+start tool (0.3976, -0.0779, 0.2191)
+IK theta=(180.0, 0.0, 0): no solution (Server error name=ERROR_DEVICE, sub name=METHOD_FAILED => IK solution found but )
+theta=(180.0, 0.0, -135) max|dq|=21.4 deg; path z [0.219, 0.221] x [0.340, 0.398] y [-0.078, -0.020]
+path check OK; duration 8.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 8.9 s, max joint speed 8.9 deg/s; final (0.3393, -0.0198, 0.2192) theta=(-0.1, -179.9, 45.1) err 1.1 mm
+saved /home/robot/robt615-optimal-control/data/runs/20261126_045333_p_raw_demo_p_raw_slow_circle: 4109 control ticks (period mean 25.4 ms, max 43.8 ms), 4232 frames; fault: None
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/track.py", line 688, in <module>
+    main()
+  File "/home/robot/robt615-optimal-control/scripts/track.py", line 651, in main
+    run_gui(ctl, vision, a, None if a.no_log else out)
+  File "/home/robot/robt615-optimal-control/scripts/track.py", line 515, in run_gui
+    dr.text((12, 54 + 28 * i), t_, font=font, fill=(255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0))
+  File "/usr/lib/python3/dist-packages/PIL/ImageDraw.py", line 565, in text
+    draw_text(ink, 0)
+  File "/usr/lib/python3/dist-packages/PIL/ImageDraw.py", line 510, in draw_text
+    mask, offset = font.getmask2(
+                   ^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/PIL/ImageFont.py", line 602, in getmask2
+    offset = self.font.render(
+             ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

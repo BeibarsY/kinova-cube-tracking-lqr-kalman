@@ -1,0 +1,7 @@
+mode chirp: 44.0 s
+arm state: ARMSTATE_SERVOING_READY
+theta=(180.0, 0.0, 0.0) max|dq|=0.8 deg; path z [0.214, 0.220] x [0.336, 0.340] y [-0.021, -0.020]
+path check OK; duration 3.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 3.7 s, max joint speed 4.9 deg/s; final (0.3392, -0.0202, 0.2188) theta=(-0.0, 179.8, 180.0) err 1.5 mm
+done: 1740 commands (39.6 Hz), 11135 feedback rows; end pose (0.3518, -0.0087, 0.2190)
+saved /home/robot/robt615-optimal-control/data/ident/chirp_20261126_013529_cmd.csv /home/robot/robt615-optimal-control/data/ident/chirp_20261126_013529_fb.csv

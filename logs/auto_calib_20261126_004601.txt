@@ -1,0 +1,32 @@
+arm state: ARMSTATE_SERVOING_READY
+point (0.3898, 0.3396, 0.22) not usable (no IK solution), pulling in
+point (0.3718, 0.3216, 0.22) not usable (no IK solution), pulling in
+grid centre (0.300, 0.250); points: [(0.2998, 0.2496, 0.22), (0.21, 0.1596, 0.22), (0.21, 0.3396, 0.22), (0.3538, 0.3036, 0.22), (0.3898, 0.1596, 0.22), (0.2998, 0.3396, 0.22)]
+start tool (0.2998, 0.2496, 0.249)
+theta=(180.0, 0.0, 0.0) max|dq|=6.8 deg; path z [0.220, 0.249] x [0.300, 0.300] y [0.250, 0.250]
+path check OK; duration 3.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 3.7 s, max joint speed 7.7 deg/s; final (0.2993, 0.2492, 0.2188) theta=(179.8, 0.1, 0.1) err 1.4 mm
+пара 1 записана: пиксель (751, 670) -> (+0.299, +0.249)
+start tool (0.2994, 0.2492, 0.219)
+theta=(180.0, 0.0, 0.0) max|dq|=35.2 deg; path z [0.219, 0.226] x [0.210, 0.299] y [0.160, 0.249]
+path check OK; duration 13.2 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 14.2 s, max joint speed 7.9 deg/s; final (0.2092, 0.1588, 0.2191) theta=(179.8, 0.2, 0.0) err 1.4 mm
+пара 2 записана: пиксель (784, 540) -> (+0.210, +0.159)
+start tool (0.2095, 0.159, 0.2194)
+theta=(180.0, 0.0, 0.0) max|dq|=38.8 deg; path z [0.219, 0.227] x [0.210, 0.227] y [0.159, 0.340]
+path check OK; duration 14.5 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 15.6 s, max joint speed 9.5 deg/s; final (0.21, 0.3394, 0.2191) theta=(179.9, 0.0, 0.1) err 0.9 mm
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/auto_calib.py", line 265, in <module>
+    main()
+  File "/home/robot/robt615-optimal-control/scripts/auto_calib.py", line 149, in main
+    d = det.detect(img)
+        ^^^^^^^^^^^^^^^
+  File "/home/robot/robt615-optimal-control/robt615/vision.py", line 108, in detect
+    m = self.mask(img)
+        ^^^^^^^^^^^^^^
+  File "/home/robot/robt615-optimal-control/robt615/vision.py", line 96, in mask
+    m |= (h >= lo) & (h <= hi)
+    ^
+KeyboardInterrupt
+FATAL: exception not rethrown

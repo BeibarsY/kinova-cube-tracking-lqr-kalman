@@ -1,0 +1,10 @@
+arm state: ARMSTATE_SERVOING_READY
+start joints: [-23.0, -37.3, 44.1, 56.1, 113.4, -41.6]
+start tool  : (0.2907, -0.2139, 0.2799) (160.5, 30.5, 3.5)
+IK theta=(180.0, 0.0, 0.0): joints [-6.7, -33.0, 55.5, 90.0, 91.6, -6.7]  max|dq|=34.8 deg
+chosen theta=(180.0, 0.0, 0.0)  max|dq|=34.8 deg  FK(target)=(0.4, -0.0, 0.25) theta=(180.0, 0.0, 0.0)
+path: z range [0.249, 0.280], x range [0.291, 0.400], y range [-0.214, -0.000]
+path check OK; planned duration 4.4 s at <= 8.0 deg/s
+result: ACTION_END   elapsed 5.1 s, max joint speed 18.6 deg/s
+final tool: (0.3992, -0.0001, 0.2487) theta=(-0.1, 179.7, 180.0)  position error 1.5 mm
+final joints: [353.3, 327.0, 55.6, 89.9, 91.6, 353.3]

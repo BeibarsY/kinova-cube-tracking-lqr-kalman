@@ -1,0 +1,13 @@
+# Software workspace box for the tool pose (robot BASE frame, metres).
+# Every Cartesian command is filtered by this box (scripts and controllers).
+# tool frame = 0.13 m past the flange (gripper fingertips), per GetToolConfiguration.
+#
+# The robot has its factory "Base Protection Zone" (enabled): cylinder, origin x=-0.05,
+# radius 0.35, height 0.17. z_min = 0.18 keeps the whole box above it.
+# 2026-11-25 measured tool pose after manual jog: (0.308, -0.249, 0.312) -> inside.
+x: [0.20, 0.45]    # forward from the base; max 0.45: ZED moved close to the +x side (2026-11-26)
+y: [-0.30, 0.40]   # +y = towards the ZED and over the foam (verified 2026-11-26 by a probe move)
+z: [0.18, 0.45]    # height of tool_pose above the base origin
+max_speed: 0.08    # m/s, hard ceiling on |v| (software); first runs use --vmax 0.05 (user decision 2026-11-26)
+# robot-side backup: CARTESIAN_JOYSTICK twist_linear soft limit = 0.12 m/s (applied 2026-11-26)
+# (scripts/robot_soft_limits.py; factory 0.25, restore with `reset`)

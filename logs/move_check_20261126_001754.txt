@@ -1,0 +1,33 @@
+arm state: ARMSTATE_SERVOING_READY
+start joints: [-23.0, -37.3, 44.1, 56.1, 113.4, -41.6]
+start tool  : (0.2907, -0.2139, 0.2799) (160.5, 30.5, 3.5)
+IK theta=(180.0, 0.0, 0): joints [-6.7, -33.0, 55.5, 90.0, 91.6, -6.7]  max|dq|=34.8 deg
+IK theta=(180.0, 0.0, 90): joints [-6.7, -33.0, 55.5, 90.0, 91.6, -96.7]  max|dq|=55.2 deg
+IK theta=(180.0, 0.0, -90): joints [-6.7, -33.0, 55.5, 90.0, 91.6, 83.3]  max|dq|=124.8 deg
+IK theta=(180.0, 0.0, 180): no solution (Server error name=ERROR_DEVICE, sub name=METHOD_FAILED => IK solution found but )
+IK theta=(180.0, 0.0, 45): joints [-6.7, -33.0, 55.5, 90.0, 91.6, -51.7]  max|dq|=33.9 deg
+IK theta=(180.0, 0.0, -45): joints [-6.7, -33.0, 55.5, 90.0, 91.6, 38.3]  max|dq|=79.8 deg
+IK theta=(180.0, 0.0, 135): joints [-6.7, -33.0, 55.5, 90.0, 91.6, -141.7]  max|dq|=100.2 deg
+IK theta=(180.0, 0.0, -135): joints [-6.7, -33.0, 55.5, 90.0, 91.6, 128.3]  max|dq|=169.8 deg
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/move_to_pose.py", line 219, in <module>
+    main()
+  File "/home/robot/robt615-optimal-control/scripts/move_to_pose.py", line 134, in main
+    pts, problems = check_path(io, q0, q1, box)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/robot/robt615-optimal-control/scripts/move_to_pose.py", line 82, in check_path
+    p, _ = fk(io, q)
+           ^^^^^^^^^
+  File "/home/robot/robt615-optimal-control/scripts/move_to_pose.py", line 54, in fk
+    p = io.base.ComputeForwardKinematics(joint_angles_msg(q))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/robot/kinova-memory/.venv/lib/python3.12/site-packages/kortex_api/autogen/client_stubs/BaseClientRpc.py", line 2126, in ComputeForwardKinematics
+    result = future.result(options.getTimeoutInSecond())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+kortex_api.Exceptions.KServerException.KServerException: Server error name=ERROR_INTERNAL, sub name=METHOD_FAILED => Sending request for forward kinematics calculations failed: Failed 
+

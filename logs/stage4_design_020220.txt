@@ -1,0 +1,36 @@
+LQR + KF, Q/R sweep (nominal plant / perturbed plant)
+ emax  rho |  slowC  slowL   medC   medL step_set step_os du_medC | pert_medC pert_step_os | |pole|max
+    1  0.0 |   0.95   3.54   3.17  13.32     1.72     0.4   118.1 |      8.36          2.9 |     0.730
+    1  1.0 |   0.95   3.54   3.18  13.32     1.72     0.4   118.7 |      8.36          2.9 |     0.723
+    2  0.0 |   1.05   3.57   3.62  13.55     1.72     0.4    75.0 |      8.87          2.9 |     0.796
+    2  1.0 |   1.06   3.57   3.67  13.55     1.72     0.3    76.3 |      8.89          2.8 |     0.786
+    3  0.0 |   1.17   3.59   4.09  13.70     1.72     0.3    57.6 |      9.52          2.9 |     0.826
+    3  1.0 |   1.19   3.59   4.18  13.68     1.72     0.2    59.3 |      9.56          2.7 |     0.814
+    5  0.0 |   1.38   3.67   4.96  14.00     1.73     0.3    43.2 |     10.80          2.8 |     0.857
+    5  1.0 |   1.43   3.67   5.15  13.92     1.74     0.2    45.1 |     10.87          2.3 |     0.842
+    8  0.0 |   1.71   3.78   6.20  14.23     1.76     0.2    34.9 |     12.95          2.3 |     0.878
+    8  1.0 |   1.81   3.78   6.50  13.97     1.79     0.1    37.2 |     12.88          1.5 |     0.882
+   12  0.0 |   2.14   3.89   7.72  14.32     1.81     0.1    29.8 |     15.39          1.7 |     0.893
+   12  1.0 |   2.31   3.91   8.06  13.82     1.91     0.1    32.4 |     14.95          0.7 |     0.925
+   20  0.0 |   2.96   4.13  10.16  14.11     1.96     0.1    25.9 |     17.94          0.6 |     0.932
+   20  1.0 |   3.20   4.27  10.27  13.31     2.23     0.1    28.6 |     17.17          0.0 |     0.955
+
+CHOSEN: e_max = 3 mm, rho = 0.0  (Q = diag(1.11e+05, 0), R = 400)
+  axis x: G = [14.614, 1.422, 0.259, 0.281, 0.094]  closed-loop poles [0j, (-0+0j), (-0-0j), (0.781+0.145j), (0.781-0.145j)]
+  axis y: G = [14.777, 1.827, 0.238, 0.259, 0.142]  closed-loop poles [0j, (-0+0j), (-0-0j), (0.815+0.134j), (0.815-0.134j)]
+
+Comparison (nominal plant, chosen weights):
+controller                 slow_circle   slow_line  med_circle    med_line        step
+(P baseline: Kp = 15.0 1/s chosen by the same overshoot rule)
+LQR+KF (delay model)          1.17 mm    3.59 mm    4.09 mm   13.70 mm   31.83 mm
+LQR raw (delay model)         1.42 mm    3.42 mm    4.34 mm   12.72 mm   30.76 mm
+LQR+KF, no delay in model     1.10 mm    3.61 mm    3.82 mm   13.68 mm   31.80 mm
+LQR+KF, no feedforward        6.41 mm    5.94 mm   12.79 mm   11.60 mm   31.94 mm
+P raw (Kp=15.0)               3.62 mm    4.65 mm    6.74 mm   12.96 mm   30.87 mm
+                                   lag         lag         lag         lag         lag
+LQR+KF (delay model)             10 ms       55 ms       25 ms      170 ms      800 ms
+LQR raw (delay model)            35 ms       70 ms       50 ms      165 ms      800 ms
+LQR+KF, no delay in model         5 ms       50 ms       20 ms      165 ms      800 ms
+LQR+KF, no feedforward          215 ms      205 ms      215 ms      205 ms      800 ms
+P raw (Kp=15.0)                 100 ms      130 ms      100 ms      190 ms      800 ms
+saved config/lqr.yaml, data/sim/stage4_*.png/csv

@@ -1,0 +1,48 @@
+q_m2_s3: 0.0001
+r_xy_m:
+- 6.552812664267852e-05
+- 0.00012038968557507483
+gate_chi2: 13.8
+gate_min_m: 0.05
+max_rejects: 3
+lost_timeout_s: 0.3
+design_horizon_s: 0.08
+best_q_per_horizon:
+  0ms: 31.622776601683796
+  20ms: 0.0006812920690579607
+  80ms: 0.00046415888336127773
+  150ms: 0.00031622776601683794
+  250ms: 0.0001467799267622069
+pred_rms_mm:
+  0ms:
+    hold: 0.17
+    finite_diff: 0.17
+    kf: 0.68
+  20ms:
+    hold: 2.24
+    finite_diff: 2.54
+    kf: 1.77
+  80ms:
+    hold: 7.1
+    finite_diff: 7.79
+    kf: 5.18
+  150ms:
+    hold: 12.43
+    finite_diff: 14.95
+    kf: 10.5
+  250ms:
+    hold: 19.23
+    finite_diff: 25.98
+    kf: 19.0
+velocity_rms_cm_s: 3.05
+velocity_lag_ms: 30
+source: cube_20261126_015101.csv
+spike_guard_m: 0.002
+spike_guard_note: 'hold a detection >2 mm off the prediction for one frame; drop it
+  if the next frame reverts (single-frame glitches 2.8-26 mm seen live 2026-11-26);
+  2 vs 4 mm: no cost on hand prediction'
+q_prediction_opt_m2_s3: 0.00046415888336127773
+q_note: 'q used for CONTROL = 1e-4 (2026-11-26): live static cube showed 0.3-0.5 mm
+  frame-to-frame noise; prediction-optimal q 4.6e-4 gives 0.3-1.2 cm/s velocity jitter
+  -> feedforward jitter. 1e-4: hand prediction 80 ms 6.1 mm (opt 5.5, hold-last 7.1),
+  static velocity jitter 0.18-0.56 cm/s'

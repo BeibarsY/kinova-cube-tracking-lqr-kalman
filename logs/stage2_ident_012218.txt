@@ -1,0 +1,7 @@
+schedule: 51 segments, 75.0 s
+arm state: ARMSTATE_SERVOING_READY
+theta=(180.0, 0.0, 0.0) max|dq|=1.6 deg; path z [0.219, 0.220] x [0.340, 0.345] y [-0.020, -0.020]
+path check OK; duration 3.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 3.7 s, max joint speed 3.6 deg/s; final (0.3392, -0.0202, 0.2188) theta=(-0.0, 179.8, 180.0) err 1.5 mm
+done: 2966 commands (39.6 Hz), 18887 feedback rows; end pose (0.3397, -0.0216, 0.2193)
+saved /home/robot/robt615-optimal-control/data/ident/steps_20261126_012218_cmd.csv /home/robot/robt615-optimal-control/data/ident/steps_20261126_012218_fb.csv

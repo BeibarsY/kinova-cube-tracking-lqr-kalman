@@ -1,0 +1,7 @@
+== before
+CARTESIAN_JOYSTICK     twist_linear=0.250 m/s  twist_angular=45.8 deg/s
+CARTESIAN_TRAJECTORY   twist_linear=0.250 m/s  twist_angular=0.0 deg/s
+== set
+set CARTESIAN_JOYSTICK twist_linear soft limit = 0.05 m/s
+CARTESIAN_JOYSTICK     twist_linear=0.050 m/s  twist_angular=45.8 deg/s
+CARTESIAN_TRAJECTORY   twist_linear=0.250 m/s  twist_angular=0.0 deg/s

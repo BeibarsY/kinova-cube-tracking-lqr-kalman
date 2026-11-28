@@ -1,0 +1,8 @@
+arm state: ARMSTATE_SERVOING_MANUALLY_CONTROLLED
+start tool (0.3918, 0.041, 0.2194)
+IK theta=(180.0, 0.0, 0): no solution (Server error name=ERROR_DEVICE, sub name=METHOD_FAILED => IK solution found but )
+theta=(180.0, 0.0, -90) max|dq|=17.2 deg; path z [0.219, 0.221] x [0.340, 0.392] y [-0.020, 0.041]
+path check OK; duration 6.5 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 7.3 s, max joint speed 8.5 deg/s; final (0.3392, -0.0199, 0.2192) theta=(-0.2, 180.0, 90.0) err 1.1 mm
+duration reached
+saved /home/robot/robt615-optimal-control/data/runs/20261126_032859_lqr_kf_step2_emax3_slow: 1461 control ticks (period mean 25.6 ms, max 49.8 ms), 1536 frames; fault: None

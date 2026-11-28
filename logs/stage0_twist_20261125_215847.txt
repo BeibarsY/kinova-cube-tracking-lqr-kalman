@@ -1,0 +1,14 @@
+servoing mode: SINGLE_LEVEL_SERVOING
+start tool pose [m]: x=0.0900 y=0.0254 z=0.0596
+
+=== A) 500 SendTwistCommand (zero, TCP) ===
+  rate: 40.0 Hz   period: mean 25.00, median 25.04, p95 28.70, max 29.91 ms
+  (includes a UDP watchdog read every 10 sends)
+
+=== B) 500 x [UDP RefreshFeedback + zero twist] ===
+  loop rate: 40.0 Hz   period: mean 25.00, median 25.04, p95 28.67, max 53.84 ms
+  read  part: mean 1.46, median 1.48, p95 1.64, max 1.98 ms
+  twist part: mean 23.53, median 23.56, p95 27.28, max 52.36 ms
+
+Stop() sent. end tool pose [m]: x=0.0900 y=0.0254 z=0.0596
+max drift during run 0.02 mm, max |joint vel| 0.080 deg/s

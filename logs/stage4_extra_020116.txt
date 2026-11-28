@@ -1,0 +1,25 @@
+(a) delay in the LQR model or not  [med circle RMS mm / roughness cm/s^2 | step overshoot mm]
+e_max  1 mm:  delay/nominal:   3.2/ 118| 0.4  delay/L+30ms:   8.4/  79| 2.9  delay/L+60ms:  11.3/  63| 4.2  no-delay/nominal:   3.0/ 104| 3.1  no-delay/L+30ms:   9.5/  68| 5.2  no-delay/L+60ms:  14.3/  41| 6.8
+e_max  2 mm:  delay/nominal:   3.6/  75| 0.4  delay/L+30ms:   8.9/  53| 2.9  delay/L+60ms:  11.9/  42| 4.2  no-delay/nominal:   3.4/  68| 2.9  no-delay/L+30ms:   9.7/  47| 5.0  no-delay/L+60ms:  14.3/  31| 6.7
+e_max  3 mm:  delay/nominal:   4.1/  58| 0.3  delay/L+30ms:   9.5/  41| 2.9  delay/L+60ms:  12.9/  31| 4.1  no-delay/nominal:   3.8/  54| 2.6  no-delay/L+30ms:  10.2/  37| 5.0  no-delay/L+60ms:  15.0/  22| 6.4
+e_max  5 mm:  delay/nominal:   5.0/  43| 0.3  delay/L+30ms:  10.8/  31| 2.8  delay/L+60ms:  14.9/  22| 3.9  no-delay/nominal:   4.6/  42| 2.1  no-delay/L+30ms:  11.3/  29| 4.6  no-delay/L+60ms:  16.6/  20| 5.9
+
+(b) P baseline Kp sweep  [med circle RMS mm, roughness | step overshoot mm]  nominal / L+30ms / L+60ms
+Kp  2.0:  nominal:  29.3,   10 |   1.2  L+30ms:  35.4,   11 |   3.3  L+60ms:  36.7,   12 |   4.2
+Kp  4.0:  nominal:  17.1,   13 |   4.1  L+30ms:  21.5,   14 |   6.5  L+60ms:  24.0,   14 |   7.7
+Kp  6.0:  nominal:  12.0,   16 |   5.1  L+30ms:  17.3,   16 |   7.4  L+60ms:  20.0,   15 |   8.7
+Kp  8.0:  nominal:   9.6,   20 |   5.6  L+30ms:  14.4,   18 |   7.7  L+60ms:  18.3,   16 |   9.1
+Kp 10.0:  nominal:   8.1,   24 |   5.8  L+30ms:  13.1,   20 |   7.8  L+60ms:  17.2,   18 |   9.4
+Kp 12.0:  nominal:   7.2,   28 |   5.9  L+30ms:  12.5,   22 |   7.9  L+60ms:  16.8,   19 |   9.5
+Kp 15.0:  nominal:   6.7,   35 |   6.0  L+30ms:  12.3,   24 |   8.0  L+60ms:  16.5,   21 |   9.6
+
+(c) recorded hand motion (stage 3), slowed down
+  median speed 3 cm/s (time x1.58, 74 s, vmax 5 cm/s):
+     LQR+KF         RMS 24.10 mm, max  75.5, lag  520 ms, |u| rms 4.2 cm/s, saturated 62%
+     LQR raw        RMS 24.38 mm, max  76.4, lag  530 ms, |u| rms 4.2 cm/s, saturated 61%
+     P raw Kp=6.0   RMS 28.30 mm, max  86.2, lag  640 ms, |u| rms 3.9 cm/s, saturated 50%
+  median speed 6 cm/s (time x0.79, 37 s, vmax 8 cm/s):
+     LQR+KF         RMS 36.03 mm, max  98.5, lag  475 ms, |u| rms 7.0 cm/s, saturated 69%
+     LQR raw        RMS 36.46 mm, max 100.4, lag  485 ms, |u| rms 6.9 cm/s, saturated 68%
+     P raw Kp=6.0   RMS 44.04 mm, max 117.7, lag  630 ms, |u| rms 6.7 cm/s, saturated 62%
+saved data/sim/stage4_delay_model.png

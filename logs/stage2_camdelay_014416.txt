@@ -1,0 +1,5 @@
+ZED 48.8 fps
+arm state: ARMSTATE_SERVOING_READY
+refused: path check failed: s=0.07 outside box+margin: (0.473, 0.171, 0.461); s=0.08 outside box+margin: (0.481, 0.164, 0.463); s=0.10 outside box+margin: (0.489, 0.157, 0.466)
+FATAL: exception not rethrown
+timeout: the monitored command dumped core

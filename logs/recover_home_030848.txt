@@ -1,0 +1,3 @@
+servoing SINGLE_LEVEL_SERVOING arm ARMSTATE_SERVOING_READY
+start joints [0.0, 270.0, 0.0, 0.0, 359.9, 0.0], max dq 75.0 deg, duration 28.1 s
+result ACTION_END in 29.7 s, max joint speed 11.2, min tool z 0.186; tool now (0.439, 0.194, 0.448)

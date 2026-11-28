@@ -1,0 +1,6 @@
+arm state: ARMSTATE_SERVOING_READY
+start joints: [-23.0, -37.3, 44.1, 56.1, 113.4, -41.6]
+start tool  : (0.2907, -0.2139, 0.2799) (160.5, 30.5, 3.5)
+chosen theta=(180.0, 0.0, 45)  max|dq|=33.9 deg  FK(target)=(0.4, -0.0, 0.25) theta=(-180.0, 0.0, 45.0)
+path: z range [0.249, 0.280], x range [0.291, 0.400], y range [-0.214, -0.000]
+path check OK; planned duration 4.2 s at <= 8.0 deg/s

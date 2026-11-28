@@ -1,0 +1,5 @@
+ZED 48.2 fps
+arm state: ARMSTATE_SERVOING_MANUALLY_CONTROLLED
+refused: no IK solution
+FATAL: exception not rethrown
+timeout: the monitored command dumped core

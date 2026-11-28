@@ -1,0 +1,38 @@
+servoing: SINGLE_LEVEL_SERVOING
+arm state: ARMSTATE_SERVOING_MANUALLY_CONTROLLED
+firmware: 2.3.2-r.3
+action 'Retract': joints [357.0, 21.0, 150.0, 272.0, 320.0, 273.0]
+action 'Home': joints [0.0, 344.0, 75.0, 0.0, 300.0, 0.0]
+action 'Packaging': joints [270.0, 148.0, 148.0, 270.0, 140.0, 0.0]
+action 'Zero': joints [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+action 'New Joint Angles': joints [360.0, 343.9, 75.1, 0.1, 226.4, 360.0]
+protection zones: 1 ['Base Protection Zone']
+tool transform: x=0.0000 y=0.0000 z=0.1300 m, theta=(0.0,0.0,90.0); mass=0.000 kg
+cartesian ref frame: CARTESIAN_REFERENCE_FRAME_BASE
+Traceback (most recent call last):
+  File "<stdin>", line 38, in <module>
+AttributeError: 'KinematicLimits' object has no attribute 'twist_linear_limit'
+KinematicLimits fields: ['control_mode', 'twist_linear', 'twist_angular', 'joint_speed_limits', 'joint_acceleration_limits']
+hard limits: twist_linear: 0.3 twist_angular: 48.701412 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 91.67324 joint_speed_limits: 91.67324 joint_speed_limits: 183.34648 joint_acceleration_limits: 57.295776 joint_acceleration_limits: 28.647888 joint_acceleration_limits: 22.91831 joint_acceleration_limits: 57.295776 joint_acceleration_limits: 572.9
+soft CARTESIAN_JOYSTICK: control_mode: CARTESIAN_JOYSTICK twist_linear: 0.25 twist_angular: 45.83662 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 89.95437
+soft CARTESIAN_TRAJECTORY: control_mode: CARTESIAN_TRAJECTORY twist_linear: 0.25 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 57.295776 joint_speed_limits: 89.95437
+zone: handle { identifier: 1 permission: 3 } name: "Base Protection Zone" is_enabled: true shape { shape_type: CYLINDER origin { x: -0.05 } orientation { row1 { column1: 1.0 } row2 { column2: 1.0 } row3 { column3: 1.0 } } dimensions: 0.35 dimensions: 0.17 }
+Traceback (most recent call last):
+  File "<stdin>", line 23, in <module>
+AttributeError: 'ArmStateInformation' object has no attribute 'connection_information'
+arm state: ARMSTATE_SERVOING_MANUALLY_CONTROLLED
+FK current : x=0.308 y=-0.249 z=0.312  theta=(158,26,2)  r_from_zone_axis=0.436
+FK Home    : x=0.439 y=0.194 z=0.449  theta=(91,-1,150)  r_from_zone_axis=0.526
+FK Retract : x=0.130 y=-0.069 z=0.118  theta=(11,178,83)  r_from_zone_axis=0.193
+joints [333.9, 317.6, 26.4, 53.4, 118.1, 310.6]
+  feedback tool_pose : 0.3084 -0.2488 0.3120  th=(157.9,26.3,2.3)
+  GetMeasuredCartPose: 0.3084 -0.2488 0.3120  th=(157.9,26.3,2.3)
+  FK(joints)         : 0.3084 -0.2488 0.3120  th=(157.9,26.3,2.3)
+joints [333.9, 317.6, 26.4, 53.4, 118.1, 310.6]
+  feedback tool_pose : 0.3084 -0.2488 0.3120  th=(157.9,26.3,2.3)
+  GetMeasuredCartPose: 0.3084 -0.2488 0.3120  th=(157.9,26.3,2.3)
+  FK(joints)         : 0.3084 -0.2488 0.3120  th=(157.9,26.3,2.3)
+joints [333.9, 317.6, 26.4, 53.4, 118.1, 310.6]
+  feedback tool_pose : 0.3084 -0.2488 0.3120  th=(157.9,26.3,2.3)
+  GetMeasuredCartPose: 0.3084 -0.2488 0.3120  th=(157.9,26.3,2.3)
+  FK(joints)         : 0.3084 -0.2488 0.3120  th=(157.9,26.3,2.3)

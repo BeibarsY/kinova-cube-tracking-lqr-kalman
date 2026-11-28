@@ -1,0 +1,6 @@
+cube lost at t=28.17 s -> stop
+cube back -> resume
+cube lost at t=60.22 s -> stop
+cube back -> resume
+duration reached
+saved /home/robot/robt615-optimal-control/data/runs/20261126_021818_lqr_kf_dry_moving_virtual: 8667 control ticks (period mean 25.0 ms, max 34.4 ms), 10853 frames; fault: None

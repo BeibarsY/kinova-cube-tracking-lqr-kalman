@@ -1,0 +1,29 @@
+arm state: ARMSTATE_SERVOING_READY
+grid centre (0.350, 0.120); points: [(0.35, 0.12, 0.22), (0.28, 0.05, 0.22), (0.28, 0.19, 0.22), (0.42, 0.19, 0.22), (0.42, 0.05, 0.22), (0.35, 0.19, 0.22)]
+start tool (0.4196, 0.1196, 0.2488)
+theta=(180.0, 0.0, 0.0) max|dq|=34.8 deg; path z [0.220, 0.249] x [0.350, 0.420] y [0.120, 0.121]
+path check OK; duration 13.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 14.1 s, max joint speed 8.9 deg/s; final (0.3493, 0.1196, 0.2188) theta=(179.9, 0.2, 0.0) err 1.5 mm
+пара 1 записана: пиксель (548, 544) -> (+0.349, +0.120)
+start tool (0.3495, 0.1196, 0.219)
+theta=(180.0, 0.0, 0.0) max|dq|=23.5 deg; path z [0.219, 0.223] x [0.280, 0.349] y [0.050, 0.120]
+path check OK; duration 8.8 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 9.7 s, max joint speed 8.3 deg/s; final (0.279, 0.0497, 0.2191) theta=(-0.1, 179.8, 180.0) err 1.4 mm
+пара 2 записана: пиксель (559, 457) -> (+0.279, +0.050)
+start tool (0.2793, 0.0498, 0.2194)
+theta=(180.0, 0.0, 0.0) max|dq|=25.6 deg; path z [0.219, 0.221] x [0.279, 0.289] y [0.050, 0.190]
+path check OK; duration 9.6 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 10.5 s, max joint speed 10.1 deg/s; final (0.2796, 0.1896, 0.2192) theta=(179.9, 0.1, 0.1) err 1.0 mm
+start tool (0.2796, 0.1896, 0.2192)
+theta=(180.0, 0.0, 0.0) max|dq|=50.6 deg; path z [0.219, 0.227] x [0.280, 0.420] y [0.190, 0.198]
+path check OK; duration 19.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 20.2 s, max joint speed 9.4 deg/s; final (0.4199, 0.1897, 0.2188) theta=(-0.1, 179.9, 180.0) err 1.2 mm
+start tool (0.4197, 0.1896, 0.2186)
+theta=(180.0, 0.0, 0.0) max|dq|=20.9 deg; path z [0.219, 0.221] x [0.420, 0.427] y [0.050, 0.190]
+path check OK; duration 7.8 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 8.7 s, max joint speed 11.4 deg/s; final (0.4196, 0.0496, 0.219) theta=(-0.1, 179.8, 180.0) err 1.2 mm
+пара 3 записана: пиксель (422, 549) -> (+0.420, +0.050)
+start tool (0.4195, 0.0497, 0.2189)
+theta=(180.0, 0.0, 0.0) max|dq|=21.3 deg; path z [0.219, 0.220] x [0.350, 0.420] y [0.050, 0.190]
+path check OK; duration 8.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 8.8 s, max joint speed 10.1 deg/s; final (0.3492, 0.1897, 0.2189) theta=(179.9, 0.2, 0.0) err 1.4 mm

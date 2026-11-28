@@ -1,0 +1,527 @@
+arm state: ARMSTATE_SERVOING_READY
+40976.058 refresh #20 focus=True held=[] p=(0.3123, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40978.072 refresh #40 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40980.086 refresh #60 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40982.101 refresh #80 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40984.119 refresh #100 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40985.220 PRESS   keysym='x' keycode=53
+40985.299 RELEASE keysym='x' keycode=53
+40985.404 PRESS   keysym='x' keycode=53
+40985.467 RELEASE keysym='x' keycode=53
+40985.612 PRESS   keysym='x' keycode=53
+40985.651 RELEASE keysym='x' keycode=53
+40985.804 PRESS   keysym='x' keycode=53
+40985.867 RELEASE keysym='x' keycode=53
+40986.028 PRESS   keysym='x' keycode=53
+40986.084 RELEASE keysym='x' keycode=53
+40986.133 refresh #120 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40986.220 PRESS   keysym='x' keycode=53
+40986.259 RELEASE keysym='x' keycode=53
+40986.396 PRESS   keysym='x' keycode=53
+40986.451 RELEASE keysym='x' keycode=53
+40986.556 PRESS   keysym='x' keycode=53
+40986.620 RELEASE keysym='x' keycode=53
+40986.741 PRESS   keysym='x' keycode=53
+40986.787 RELEASE keysym='x' keycode=53
+40986.899 PRESS   keysym='x' keycode=53
+40986.979 RELEASE keysym='x' keycode=53
+40987.075 PRESS   keysym='x' keycode=53
+40987.139 RELEASE keysym='x' keycode=53
+40987.228 PRESS   keysym='x' keycode=53
+40987.728 RELEASE keysym='x' keycode=53
+40987.728 PRESS   keysym='x' keycode=53
+40987.758 RELEASE keysym='x' keycode=53
+40987.758 PRESS   keysym='x' keycode=53
+40987.788 RELEASE keysym='x' keycode=53
+40987.789 PRESS   keysym='x' keycode=53
+40987.819 RELEASE keysym='x' keycode=53
+40987.819 PRESS   keysym='x' keycode=53
+40987.849 RELEASE keysym='x' keycode=53
+40987.849 PRESS   keysym='x' keycode=53
+40987.879 RELEASE keysym='x' keycode=53
+40987.879 PRESS   keysym='x' keycode=53
+40987.909 RELEASE keysym='x' keycode=53
+40987.909 PRESS   keysym='x' keycode=53
+40987.939 RELEASE keysym='x' keycode=53
+40987.939 PRESS   keysym='x' keycode=53
+40987.969 RELEASE keysym='x' keycode=53
+40987.969 PRESS   keysym='x' keycode=53
+40987.999 RELEASE keysym='x' keycode=53
+40987.999 PRESS   keysym='x' keycode=53
+40988.029 RELEASE keysym='x' keycode=53
+40988.029 PRESS   keysym='x' keycode=53
+40988.059 RELEASE keysym='x' keycode=53
+40988.059 PRESS   keysym='x' keycode=53
+40988.089 RELEASE keysym='x' keycode=53
+40988.089 PRESS   keysym='x' keycode=53
+40988.119 RELEASE keysym='x' keycode=53
+40988.119 PRESS   keysym='x' keycode=53
+40988.147 refresh #140 focus=True held=[] p=(0.3123, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40988.151 RELEASE keysym='x' keycode=53
+40988.151 PRESS   keysym='x' keycode=53
+40988.181 RELEASE keysym='x' keycode=53
+40988.181 PRESS   keysym='x' keycode=53
+40988.211 RELEASE keysym='x' keycode=53
+40988.211 PRESS   keysym='x' keycode=53
+40988.227 RELEASE keysym='x' keycode=53
+40988.293 PRESS   keysym='x' keycode=53
+40988.331 RELEASE keysym='x' keycode=53
+40988.635 PRESS   keysym='x' keycode=53
+40988.699 RELEASE keysym='x' keycode=53
+40988.812 PRESS   keysym='x' keycode=53
+40988.875 RELEASE keysym='x' keycode=53
+40988.996 PRESS   keysym='x' keycode=53
+40989.051 RELEASE keysym='x' keycode=53
+40989.180 PRESS   keysym='x' keycode=53
+40989.228 RELEASE keysym='x' keycode=53
+40989.380 PRESS   keysym='x' keycode=53
+40989.444 RELEASE keysym='x' keycode=53
+40989.604 PRESS   keysym='x' keycode=53
+40989.708 RELEASE keysym='x' keycode=53
+40990.162 refresh #160 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40992.177 refresh #180 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40994.191 refresh #200 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40996.205 refresh #220 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40997.892 PRESS   keysym='equal' keycode=21
+40998.059 PRESS   keysym='x' keycode=53
+40998.171 RELEASE keysym='x' keycode=53
+40998.218 refresh #240 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+40998.332 PRESS   keysym='x' keycode=53
+40998.379 RELEASE keysym='x' keycode=53
+40998.532 PRESS   keysym='x' keycode=53
+40998.587 RELEASE keysym='x' keycode=53
+40998.724 RELEASE keysym='equal' keycode=21
+40999.030 PRESS   keysym='x' keycode=53
+40999.211 PRESS   keysym='equal' keycode=21
+40999.308 RELEASE keysym='equal' keycode=21
+40999.564 PRESS   keysym='equal' keycode=21
+40999.620 RELEASE keysym='equal' keycode=21
+40999.748 PRESS   keysym='equal' keycode=21
+40999.787 RELEASE keysym='equal' keycode=21
+40999.900 PRESS   keysym='equal' keycode=21
+40999.939 RELEASE keysym='equal' keycode=21
+41000.147 RELEASE keysym='x' keycode=53
+41000.231 refresh #260 focus=True held=[] p=(0.3124, -0.2507, 0.2799) cmd=(0.0, 0.0, 0.0)
+41000.355 PRESS   keysym='equal' keycode=21
+41000.499 PRESS   keysym='x' keycode=53
+41000.611 RELEASE keysym='x' keycode=53
+41000.724 PRESS   keysym='x' keycode=53
+41000.763 RELEASE keysym='x' keycode=53
+41000.891 PRESS   keysym='x' keycode=53
+41000.956 RELEASE keysym='x' keycode=53
+41001.083 PRESS   keysym='x' keycode=53
+41001.156 RELEASE keysym='equal' keycode=21
+41001.156 RELEASE keysym='x' keycode=53
+41001.756 PRESS   keysym='Up' keycode=111
+41001.868 RELEASE keysym='Up' keycode=111
+41001.995 PRESS   keysym='Up' keycode=111
+41002.083 RELEASE keysym='Up' keycode=111
+41002.212 PRESS   keysym='Up' keycode=111
+41002.245 refresh #280 focus=True held=['+x'] p=(0.3144, -0.2511, 0.2796) cmd=(0.01, 0.0, 0.0)
+41002.299 RELEASE keysym='Up' keycode=111
+41002.396 PRESS   keysym='Up' keycode=111
+41002.499 RELEASE keysym='Up' keycode=111
+41002.683 PRESS   keysym='Down' keycode=116
+41002.779 RELEASE keysym='Down' keycode=116
+41002.883 PRESS   keysym='Down' keycode=116
+41002.963 RELEASE keysym='Down' keycode=116
+41003.062 PRESS   keysym='Down' keycode=116
+41003.140 RELEASE keysym='Down' keycode=116
+41003.228 PRESS   keysym='Down' keycode=116
+41003.308 RELEASE keysym='Down' keycode=116
+41003.387 PRESS   keysym='Down' keycode=116
+41003.468 RELEASE keysym='Down' keycode=116
+41003.566 PRESS   keysym='Down' keycode=116
+41003.627 RELEASE keysym='Down' keycode=116
+41003.724 PRESS   keysym='Down' keycode=116
+41003.779 RELEASE keysym='Down' keycode=116
+41003.868 PRESS   keysym='Down' keycode=116
+41004.260 refresh #300 focus=True held=['-x'] p=(0.3081, -0.2507, 0.28) cmd=(-0.01, 0.0, 0.0)
+41004.368 RELEASE keysym='Down' keycode=116
+41004.368 PRESS   keysym='Down' keycode=116
+41004.398 RELEASE keysym='Down' keycode=116
+41004.398 PRESS   keysym='Down' keycode=116
+41004.429 RELEASE keysym='Down' keycode=116
+41004.429 PRESS   keysym='Down' keycode=116
+41004.459 RELEASE keysym='Down' keycode=116
+41004.459 PRESS   keysym='Down' keycode=116
+41004.490 RELEASE keysym='Down' keycode=116
+41004.490 PRESS   keysym='Down' keycode=116
+41004.520 RELEASE keysym='Down' keycode=116
+41004.520 PRESS   keysym='Down' keycode=116
+41004.550 RELEASE keysym='Down' keycode=116
+41004.550 PRESS   keysym='Down' keycode=116
+41004.580 RELEASE keysym='Down' keycode=116
+41004.580 PRESS   keysym='Down' keycode=116
+41004.610 RELEASE keysym='Down' keycode=116
+41004.611 PRESS   keysym='Down' keycode=116
+41004.641 RELEASE keysym='Down' keycode=116
+41004.641 PRESS   keysym='Down' keycode=116
+41004.671 RELEASE keysym='Down' keycode=116
+41004.672 PRESS   keysym='Down' keycode=116
+41004.702 RELEASE keysym='Down' keycode=116
+41004.702 PRESS   keysym='Down' keycode=116
+41004.732 RELEASE keysym='Down' keycode=116
+41004.732 PRESS   keysym='Down' keycode=116
+41004.762 RELEASE keysym='Down' keycode=116
+41004.763 PRESS   keysym='Down' keycode=116
+41004.793 RELEASE keysym='Down' keycode=116
+41004.793 PRESS   keysym='Down' keycode=116
+41004.823 RELEASE keysym='Down' keycode=116
+41004.823 PRESS   keysym='Down' keycode=116
+41004.853 RELEASE keysym='Down' keycode=116
+41004.854 PRESS   keysym='Down' keycode=116
+41004.884 RELEASE keysym='Down' keycode=116
+41004.884 PRESS   keysym='Down' keycode=116
+41004.914 RELEASE keysym='Down' keycode=116
+41004.915 PRESS   keysym='Down' keycode=116
+41004.945 RELEASE keysym='Down' keycode=116
+41004.945 PRESS   keysym='Down' keycode=116
+41004.976 RELEASE keysym='Down' keycode=116
+41004.976 PRESS   keysym='Down' keycode=116
+41005.006 RELEASE keysym='Down' keycode=116
+41005.006 PRESS   keysym='Down' keycode=116
+41005.036 RELEASE keysym='Down' keycode=116
+41005.037 PRESS   keysym='Down' keycode=116
+41005.068 RELEASE keysym='Down' keycode=116
+41005.069 PRESS   keysym='Down' keycode=116
+41005.099 RELEASE keysym='Down' keycode=116
+41005.100 PRESS   keysym='Down' keycode=116
+41005.130 RELEASE keysym='Down' keycode=116
+41005.130 PRESS   keysym='Down' keycode=116
+41005.155 RELEASE keysym='Down' keycode=116
+41005.283 PRESS   keysym='Left' keycode=113
+41005.783 RELEASE keysym='Left' keycode=113
+41005.783 PRESS   keysym='Left' keycode=113
+41005.813 RELEASE keysym='Left' keycode=113
+41005.813 PRESS   keysym='Left' keycode=113
+41005.843 RELEASE keysym='Left' keycode=113
+41005.843 PRESS   keysym='Left' keycode=113
+41005.874 RELEASE keysym='Left' keycode=113
+41005.874 PRESS   keysym='Left' keycode=113
+41005.904 RELEASE keysym='Left' keycode=113
+41005.904 PRESS   keysym='Left' keycode=113
+41005.934 RELEASE keysym='Left' keycode=113
+41005.935 PRESS   keysym='Left' keycode=113
+41005.964 RELEASE keysym='Left' keycode=113
+41005.964 PRESS   keysym='Left' keycode=113
+41005.994 RELEASE keysym='Left' keycode=113
+41005.995 PRESS   keysym='Left' keycode=113
+41006.025 RELEASE keysym='Left' keycode=113
+41006.025 PRESS   keysym='Left' keycode=113
+41006.055 RELEASE keysym='Left' keycode=113
+41006.055 PRESS   keysym='Left' keycode=113
+41006.085 RELEASE keysym='Left' keycode=113
+41006.085 PRESS   keysym='Left' keycode=113
+41006.115 RELEASE keysym='Left' keycode=113
+41006.115 PRESS   keysym='Left' keycode=113
+41006.146 RELEASE keysym='Left' keycode=113
+41006.146 PRESS   keysym='Left' keycode=113
+41006.176 RELEASE keysym='Left' keycode=113
+41006.177 PRESS   keysym='Left' keycode=113
+41006.206 RELEASE keysym='Left' keycode=113
+41006.206 PRESS   keysym='Left' keycode=113
+41006.236 RELEASE keysym='Left' keycode=113
+41006.236 PRESS   keysym='Left' keycode=113
+41006.266 RELEASE keysym='Left' keycode=113
+41006.266 PRESS   keysym='Left' keycode=113
+41006.273 refresh #320 focus=True held=['+y'] p=(0.2965, -0.2428, 0.2797) cmd=(0.0, 0.01, 0.0)
+41006.296 RELEASE keysym='Left' keycode=113
+41006.296 PRESS   keysym='Left' keycode=113
+41006.326 RELEASE keysym='Left' keycode=113
+41006.327 PRESS   keysym='Left' keycode=113
+41006.356 RELEASE keysym='Left' keycode=113
+41006.356 PRESS   keysym='Left' keycode=113
+41006.387 RELEASE keysym='Left' keycode=113
+41006.387 PRESS   keysym='Left' keycode=113
+41006.417 RELEASE keysym='Left' keycode=113
+41006.417 PRESS   keysym='Left' keycode=113
+41006.448 RELEASE keysym='Left' keycode=113
+41006.448 PRESS   keysym='Left' keycode=113
+41006.475 PRESS   keysym='Right' keycode=114
+41006.660 RELEASE keysym='Left' keycode=113
+41006.976 RELEASE keysym='Right' keycode=114
+41006.976 PRESS   keysym='Right' keycode=114
+41007.006 RELEASE keysym='Right' keycode=114
+41007.007 PRESS   keysym='Right' keycode=114
+41007.037 RELEASE keysym='Right' keycode=114
+41007.037 PRESS   keysym='Right' keycode=114
+41007.067 RELEASE keysym='Right' keycode=114
+41007.099 PRESS   keysym='Left' keycode=113
+41007.600 RELEASE keysym='Left' keycode=113
+41007.600 PRESS   keysym='Left' keycode=113
+41007.630 RELEASE keysym='Left' keycode=113
+41007.631 PRESS   keysym='Left' keycode=113
+41007.662 RELEASE keysym='Left' keycode=113
+41007.662 PRESS   keysym='Left' keycode=113
+41007.691 RELEASE keysym='Left' keycode=113
+41007.692 PRESS   keysym='Left' keycode=113
+41007.722 RELEASE keysym='Left' keycode=113
+41007.722 PRESS   keysym='Left' keycode=113
+41007.751 RELEASE keysym='Left' keycode=113
+41007.752 PRESS   keysym='Left' keycode=113
+41007.782 RELEASE keysym='Left' keycode=113
+41007.782 PRESS   keysym='Left' keycode=113
+41007.811 RELEASE keysym='Left' keycode=113
+41008.287 refresh #340 focus=True held=[] p=(0.2966, -0.2361, 0.28) cmd=(0.0, 0.0, 0.0)
+41010.301 refresh #360 focus=True held=[] p=(0.2967, -0.2358, 0.2798) cmd=(0.0, 0.0, 0.0)
+41010.836 PRESS   keysym='Left' keycode=113
+41011.336 RELEASE keysym='Left' keycode=113
+41011.336 PRESS   keysym='Left' keycode=113
+41011.366 RELEASE keysym='Left' keycode=113
+41011.367 PRESS   keysym='Left' keycode=113
+41011.396 RELEASE keysym='Left' keycode=113
+41011.396 PRESS   keysym='Left' keycode=113
+41011.426 RELEASE keysym='Left' keycode=113
+41011.426 PRESS   keysym='Left' keycode=113
+41011.456 RELEASE keysym='Left' keycode=113
+41011.456 PRESS   keysym='Left' keycode=113
+41011.486 RELEASE keysym='Left' keycode=113
+41011.487 PRESS   keysym='Left' keycode=113
+41011.516 RELEASE keysym='Left' keycode=113
+41011.516 PRESS   keysym='Left' keycode=113
+41011.546 RELEASE keysym='Left' keycode=113
+41011.546 PRESS   keysym='Left' keycode=113
+41011.576 RELEASE keysym='Left' keycode=113
+41011.577 PRESS   keysym='Left' keycode=113
+41011.607 RELEASE keysym='Left' keycode=113
+41011.607 PRESS   keysym='Left' keycode=113
+41011.636 RELEASE keysym='Left' keycode=113
+41011.637 PRESS   keysym='Left' keycode=113
+41011.667 RELEASE keysym='Left' keycode=113
+41011.667 PRESS   keysym='Left' keycode=113
+41011.697 RELEASE keysym='Left' keycode=113
+41011.697 PRESS   keysym='Left' keycode=113
+41011.727 RELEASE keysym='Left' keycode=113
+41011.727 PRESS   keysym='Left' keycode=113
+41011.757 RELEASE keysym='Left' keycode=113
+41011.757 PRESS   keysym='Left' keycode=113
+41011.787 RELEASE keysym='Left' keycode=113
+41011.787 PRESS   keysym='Left' keycode=113
+41011.817 RELEASE keysym='Left' keycode=113
+41011.817 PRESS   keysym='Left' keycode=113
+41011.847 RELEASE keysym='Left' keycode=113
+41011.848 PRESS   keysym='Left' keycode=113
+41011.877 RELEASE keysym='Left' keycode=113
+41011.877 PRESS   keysym='Left' keycode=113
+41011.907 RELEASE keysym='Left' keycode=113
+41011.907 PRESS   keysym='Left' keycode=113
+41011.937 RELEASE keysym='Left' keycode=113
+41011.937 PRESS   keysym='Left' keycode=113
+41011.967 RELEASE keysym='Left' keycode=113
+41011.968 PRESS   keysym='Left' keycode=113
+41011.998 RELEASE keysym='Left' keycode=113
+41011.998 PRESS   keysym='Left' keycode=113
+41012.028 RELEASE keysym='Left' keycode=113
+41012.028 PRESS   keysym='Left' keycode=113
+41012.058 RELEASE keysym='Left' keycode=113
+41012.059 PRESS   keysym='Left' keycode=113
+41012.088 RELEASE keysym='Left' keycode=113
+41012.088 PRESS   keysym='Left' keycode=113
+41012.118 RELEASE keysym='Left' keycode=113
+41012.119 PRESS   keysym='Left' keycode=113
+41012.150 RELEASE keysym='Left' keycode=113
+41012.150 PRESS   keysym='Left' keycode=113
+41012.180 RELEASE keysym='Left' keycode=113
+41012.180 PRESS   keysym='Left' keycode=113
+41012.210 RELEASE keysym='Left' keycode=113
+41012.211 PRESS   keysym='Left' keycode=113
+41012.241 RELEASE keysym='Left' keycode=113
+41012.242 PRESS   keysym='Left' keycode=113
+41012.272 RELEASE keysym='Left' keycode=113
+41012.272 PRESS   keysym='Left' keycode=113
+41012.302 RELEASE keysym='Left' keycode=113
+41012.303 PRESS   keysym='Left' keycode=113
+41012.314 refresh #380 focus=True held=['+y'] p=(0.2963, -0.2232, 0.2798) cmd=(0.0, 0.01, 0.0)
+41012.332 RELEASE keysym='Left' keycode=113
+41012.332 PRESS   keysym='Left' keycode=113
+41012.363 RELEASE keysym='Left' keycode=113
+41012.363 PRESS   keysym='Left' keycode=113
+41012.393 RELEASE keysym='Left' keycode=113
+41012.393 PRESS   keysym='Left' keycode=113
+41012.424 RELEASE keysym='Left' keycode=113
+41012.424 PRESS   keysym='Left' keycode=113
+41012.454 RELEASE keysym='Left' keycode=113
+41012.454 PRESS   keysym='Left' keycode=113
+41012.467 RELEASE keysym='Left' keycode=113
+41014.328 refresh #400 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41016.340 refresh #420 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41018.354 refresh #440 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41020.369 refresh #460 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41022.383 refresh #480 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41024.397 refresh #500 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41026.411 refresh #520 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41028.424 refresh #540 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41030.438 refresh #560 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41032.452 refresh #580 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41034.466 refresh #600 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41036.480 refresh #620 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41038.494 refresh #640 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41040.508 refresh #660 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41042.524 refresh #680 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41044.540 refresh #700 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41046.555 refresh #720 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41048.570 refresh #740 focus=True held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41050.586 refresh #760 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41052.602 refresh #780 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41054.616 refresh #800 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41056.631 refresh #820 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41058.645 refresh #840 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41060.661 refresh #860 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41062.675 refresh #880 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41064.690 refresh #900 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41066.709 refresh #920 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41068.722 refresh #940 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41070.738 refresh #960 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41072.755 refresh #980 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41074.769 refresh #1000 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41076.784 refresh #1020 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41078.799 refresh #1040 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41080.813 refresh #1060 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41082.827 refresh #1080 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41084.842 refresh #1100 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41086.856 refresh #1120 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41088.872 refresh #1140 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41090.887 refresh #1160 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41092.902 refresh #1180 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41094.917 refresh #1200 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41096.933 refresh #1220 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41098.946 refresh #1240 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41100.961 refresh #1260 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41102.975 refresh #1280 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41104.990 refresh #1300 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41107.006 refresh #1320 focus=False held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41109.021 refresh #1340 focus=True held=[] p=(0.2966, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41110.052 PRESS   keysym='Up' keycode=111
+41110.148 RELEASE keysym='Up' keycode=111
+41110.212 PRESS   keysym='Up' keycode=111
+41110.268 RELEASE keysym='Up' keycode=111
+41110.348 PRESS   keysym='Up' keycode=111
+41110.404 RELEASE keysym='Up' keycode=111
+41110.460 PRESS   keysym='Up' keycode=111
+41110.516 RELEASE keysym='Up' keycode=111
+41110.580 PRESS   keysym='Up' keycode=111
+41110.652 RELEASE keysym='Up' keycode=111
+41111.038 refresh #1360 focus=True held=[] p=(0.3021, -0.2192, 0.2802) cmd=(0.0, 0.0, 0.0)
+41111.046 PRESS   keysym='Down' keycode=116
+41111.092 RELEASE keysym='Down' keycode=116
+41111.180 PRESS   keysym='Down' keycode=116
+41111.228 RELEASE keysym='Down' keycode=116
+41111.316 PRESS   keysym='Down' keycode=116
+41111.396 RELEASE keysym='Down' keycode=116
+41111.468 PRESS   keysym='Down' keycode=116
+41111.524 RELEASE keysym='Down' keycode=116
+41113.052 refresh #1380 focus=False held=[] p=(0.2987, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41115.067 refresh #1400 focus=False held=[] p=(0.2987, -0.2189, 0.2799) cmd=(0.0, 0.0, 0.0)
+41117.082 refresh #1420 focus=True held=[] p=(0.2987, -0.2189, 0.28) cmd=(0.0, 0.0, 0.0)
+41117.797 PRESS   keysym='Up' keycode=111
+41118.297 RELEASE keysym='Up' keycode=111
+41118.297 PRESS   keysym='Up' keycode=111
+41118.327 RELEASE keysym='Up' keycode=111
+41118.327 PRESS   keysym='Up' keycode=111
+41118.357 RELEASE keysym='Up' keycode=111
+41118.358 PRESS   keysym='Up' keycode=111
+41118.388 RELEASE keysym='Up' keycode=111
+41118.388 PRESS   keysym='Up' keycode=111
+41118.418 RELEASE keysym='Up' keycode=111
+41118.418 PRESS   keysym='Up' keycode=111
+41118.448 RELEASE keysym='Up' keycode=111
+41118.448 PRESS   keysym='Up' keycode=111
+41118.478 RELEASE keysym='Up' keycode=111
+41118.478 PRESS   keysym='Up' keycode=111
+41118.508 RELEASE keysym='Up' keycode=111
+41118.508 PRESS   keysym='Up' keycode=111
+41118.538 RELEASE keysym='Up' keycode=111
+41118.538 PRESS   keysym='Up' keycode=111
+41118.569 RELEASE keysym='Up' keycode=111
+41118.569 PRESS   keysym='Up' keycode=111
+41118.599 RELEASE keysym='Up' keycode=111
+41118.599 PRESS   keysym='Up' keycode=111
+41118.629 RELEASE keysym='Up' keycode=111
+41118.630 PRESS   keysym='Up' keycode=111
+41118.636 RELEASE keysym='Up' keycode=111
+41118.668 PRESS   keysym='Down' keycode=116
+41119.096 refresh #1440 focus=True held=['-x'] p=(0.3056, -0.2192, 0.2805) cmd=(-0.01, 0.0, 0.0)
+41119.168 RELEASE keysym='Down' keycode=116
+41119.168 PRESS   keysym='Down' keycode=116
+41119.200 RELEASE keysym='Down' keycode=116
+41119.200 PRESS   keysym='Down' keycode=116
+41119.229 RELEASE keysym='Down' keycode=116
+41119.230 PRESS   keysym='Down' keycode=116
+41119.260 RELEASE keysym='Down' keycode=116
+41119.260 PRESS   keysym='Down' keycode=116
+41119.290 RELEASE keysym='Down' keycode=116
+41119.291 PRESS   keysym='Down' keycode=116
+41119.321 RELEASE keysym='Down' keycode=116
+41119.321 PRESS   keysym='Down' keycode=116
+41119.351 RELEASE keysym='Down' keycode=116
+41119.351 PRESS   keysym='Down' keycode=116
+41119.381 RELEASE keysym='Down' keycode=116
+41119.381 PRESS   keysym='Down' keycode=116
+41119.411 RELEASE keysym='Down' keycode=116
+41119.411 PRESS   keysym='Down' keycode=116
+41119.441 RELEASE keysym='Down' keycode=116
+41119.441 PRESS   keysym='Down' keycode=116
+41119.472 RELEASE keysym='Down' keycode=116
+41119.472 PRESS   keysym='Down' keycode=116
+41119.502 RELEASE keysym='Down' keycode=116
+41119.502 PRESS   keysym='Down' keycode=116
+41119.532 RELEASE keysym='Down' keycode=116
+41119.533 PRESS   keysym='Down' keycode=116
+41119.563 RELEASE keysym='Down' keycode=116
+41119.563 PRESS   keysym='Down' keycode=116
+41119.593 RELEASE keysym='Down' keycode=116
+41119.594 PRESS   keysym='Down' keycode=116
+41119.623 RELEASE keysym='Down' keycode=116
+41119.623 PRESS   keysym='Down' keycode=116
+41119.653 RELEASE keysym='Down' keycode=116
+41119.654 PRESS   keysym='Down' keycode=116
+41119.684 RELEASE keysym='Down' keycode=116
+41119.684 PRESS   keysym='Down' keycode=116
+41119.714 RELEASE keysym='Down' keycode=116
+41119.714 PRESS   keysym='Down' keycode=116
+41119.744 RELEASE keysym='Down' keycode=116
+41119.745 PRESS   keysym='Down' keycode=116
+41119.774 RELEASE keysym='Down' keycode=116
+41119.774 PRESS   keysym='Down' keycode=116
+41119.804 RELEASE keysym='Down' keycode=116
+41119.804 PRESS   keysym='Down' keycode=116
+41119.834 RELEASE keysym='Down' keycode=116
+41119.834 PRESS   keysym='Down' keycode=116
+41119.864 RELEASE keysym='Down' keycode=116
+41119.864 PRESS   keysym='Down' keycode=116
+41119.895 RELEASE keysym='Down' keycode=116
+41119.895 PRESS   keysym='Down' keycode=116
+41119.925 RELEASE keysym='Down' keycode=116
+41119.925 PRESS   keysym='Down' keycode=116
+41119.955 RELEASE keysym='Down' keycode=116
+41119.955 PRESS   keysym='Down' keycode=116
+41119.985 RELEASE keysym='Down' keycode=116
+41119.985 PRESS   keysym='Down' keycode=116
+41120.015 RELEASE keysym='Down' keycode=116
+41120.015 PRESS   keysym='Down' keycode=116
+41120.045 RELEASE keysym='Down' keycode=116
+41120.046 PRESS   keysym='Down' keycode=116
+41120.076 RELEASE keysym='Down' keycode=116
+41120.076 PRESS   keysym='Down' keycode=116
+41120.106 RELEASE keysym='Down' keycode=116
+41120.107 PRESS   keysym='Down' keycode=116
+41120.136 RELEASE keysym='Down' keycode=116
+41120.137 PRESS   keysym='Down' keycode=116
+41120.167 RELEASE keysym='Down' keycode=116
+41120.167 PRESS   keysym='Down' keycode=116
+41120.197 RELEASE keysym='Down' keycode=116
+41120.197 PRESS   keysym='Down' keycode=116
+41120.227 RELEASE keysym='Down' keycode=116
+41120.227 PRESS   keysym='Down' keycode=116
+41120.257 RELEASE keysym='Down' keycode=116
+41120.257 PRESS   keysym='Down' keycode=116
+41120.284 RELEASE keysym='Down' keycode=116
+41120.439 PRESS   keysym='Left' keycode=113
+41120.939 RELEASE keysym='Left' keycode=113
+41120.940 PRESS   keysym='Left' keycode=113
+41120.969 RELEASE keysym='Left' keycode=113
+41120.969 PRESS   keysym='Left' keycode=113
+Stop() sent
+41120.999 RELEASE keysym='Left' keycode=113
+41121.000 PRESS   keysym='Left' keycode=113

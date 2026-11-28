@@ -1,0 +1,11 @@
+# FaceCam 1000 on the Gen3 Lite wrist, looking down along the gripper (offset from the tool axis).
+device: /dev/v4l/by-id/usb-KYE_SYSTEMS_CORP._FaceCam_1000-video-index0
+width: 640
+height: 480
+fps: 30
+side_by_side: false
+red_hue: [[0, 8], [170, 179]]
+s_min: 90
+v_min: 40
+min_area_px: 1500     # cube ~120x120 px from z_tool = 0.22
+max_area_px: 120000

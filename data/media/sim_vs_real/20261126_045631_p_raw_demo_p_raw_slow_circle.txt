@@ -1,0 +1,2 @@
+20261126_045631_p_raw_demo_p_raw_slow_circle: P controller (raw camera), Kp 6, vmax 5 cm/s, segment 30.0 s, cube speed median 4.6 cm/s
+  RMS error (t>2 s): simulation 11.6 mm, real robot 11.6 mm; saturated: sim 56%, real 44%

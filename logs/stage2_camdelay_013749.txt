@@ -1,0 +1,42 @@
+ZED 48.2 fps
+arm state: ARMSTATE_SERVOING_READY
+template at (371, 169) from 242 localisation frames
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/stage2_camdelay.py", line 91, in run_twist
+    io.send_twist(vx, vy, 0.0)
+  File "/home/robot/robt615-optimal-control/robt615/kortex_io.py", line 83, in send_twist
+    self.base.SendTwistCommand(cmd)
+  File "/home/robot/kinova-memory/.venv/lib/python3.12/site-packages/kortex_api/autogen/client_stubs/BaseClientRpc.py", line 1175, in SendTwistCommand
+    result = future.result(options.getTimeoutInSecond())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+kortex_api.Exceptions.KServerException.KServerException: Server error name=ERROR_DEVICE, sub name=LOW_LEVEL_SERVOING => Failed to execute twist command: Invalid command for the current servoing mode 
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/stage2_camdelay.py", line 270, in <module>
+    main()
+  File "/home/robot/robt615-optimal-control/scripts/stage2_camdelay.py", line 213, in main
+    run_twist(io, lg, box, f, T)
+  File "/home/robot/robt615-optimal-control/scripts/stage2_camdelay.py", line 96, in run_twist
+    io.stop()
+  File "/home/robot/robt615-optimal-control/robt615/kortex_io.py", line 86, in stop
+    self.base.Stop()
+  File "/home/robot/kinova-memory/.venv/lib/python3.12/site-packages/kortex_api/autogen/client_stubs/BaseClientRpc.py", line 1117, in Stop
+    result = future.result(options.getTimeoutInSecond())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+kortex_api.Exceptions.KServerException.KServerException: Server error name=ERROR_DEVICE, sub name=LOW_LEVEL_SERVOING => Stopping motion failed for Session ID 52: Invalid command for the current servoing mode 
+
+FATAL: exception not rethrown
+timeout: the monitored command dumped core

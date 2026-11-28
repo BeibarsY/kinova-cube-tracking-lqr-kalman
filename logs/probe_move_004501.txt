@@ -1,0 +1,5 @@
+arm state: ARMSTATE_SERVOING_READY
+start tool (0.3994, -0.0002, 0.2489)
+theta=(180.0, 0.0, 0.0) max|dq|=14.2 deg; path z [0.249, 0.250] x [0.399, 0.403] y [-0.000, 0.100]
+path check OK; duration 5.3 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 6.1 s, max joint speed 10.6 deg/s; final (0.3997, 0.1001, 0.2492) theta=(179.9, 0.1, 0.1) err 0.9 mm

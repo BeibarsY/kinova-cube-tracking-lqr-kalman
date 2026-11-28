@@ -1,0 +1,7 @@
+arm state: ARMSTATE_SERVOING_READY
+start tool (0.76, -0.0097, 0.186)
+IK theta=(180.0, 0.0, 90): no solution (Server error name=ERROR_DEVICE, sub name=METHOD_FAILED => IK solution found but )
+IK theta=(180.0, 0.0, 45): no solution (Server error name=ERROR_DEVICE, sub name=METHOD_FAILED => IK solution found but )
+IK theta=(180.0, 0.0, 135): no solution (Server error name=ERROR_DEVICE, sub name=METHOD_FAILED => IK solution found but )
+theta=(180.0, 0.0, -90) max|dq|=90.0 deg; path z [0.186, 0.221] x [0.340, 0.760] y [-0.137, -0.010]
+refused: path check failed: s=0.00 outside box+margin: (0.76, -0.01, 0.186); s=0.02 outside box+margin: (0.76, -0.016, 0.19); s=0.03 outside box+margin: (0.759, -0.022, 0.194)

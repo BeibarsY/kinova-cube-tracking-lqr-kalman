@@ -1,0 +1,27 @@
+H_pixel_to_base_xy:
+- - -0.0018294664534005364
+  - 0.0016590452603305887
+  - 0.816854177608773
+- - 0.0007121260646409994
+  - 0.0019881426089388503
+  - -1.2619485434424917
+- - -0.0005860187427126343
+  - 0.002662339490196132
+  - 1.0
+n_pairs: 9
+fit_rms_mm: 0.78
+fit_max_mm: 1.04
+loo_rms_mm: 1.44
+loo_max_mm: 2.11
+image_size_wh:
+- 1280
+- 720
+camera:
+  device: /dev/v4l/by-id/usb-Technologies__Inc._ZED_2-video-index0
+  width: 2560
+  height: 720
+  image: left half
+point: red blob centroid (config/zed.yaml detector)
+tool_z_mean_m: 0.219
+saved: '2026-11-26 01:18:33'
+pairs_file: data/calib/homography_pairs.csv

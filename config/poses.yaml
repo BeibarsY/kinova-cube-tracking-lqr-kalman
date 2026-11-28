@@ -1,0 +1,18 @@
+work_center:
+  tool_pose_xyz_m:
+  - 0.3992
+  - -0.0001
+  - 0.2487
+  tool_pose_theta_deg:
+  - 180.0
+  - 0.0
+  - 0.0
+  joints_deg:
+  - 353.3
+  - 327.0
+  - 55.6
+  - 89.9
+  - 91.6
+  - 353.3
+  recorded: '2026-11-26 00:19:04'
+  source: move_to_pose.py --xyz 0.40 0.00 0.25 --theta 180 0 0

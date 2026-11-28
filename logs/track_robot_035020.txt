@@ -1,0 +1,16 @@
+arm state: ARMSTATE_SERVOING_MANUALLY_CONTROLLED
+start tool (0.3597, -0.0367, 0.2192)
+IK theta=(180.0, 0.0, 0): no solution (Server error name=ERROR_DEVICE, sub name=METHOD_FAILED => IK solution found but )
+theta=(180.0, 0.0, -135) max|dq|=6.4 deg; path z [0.219, 0.220] x [0.340, 0.360] y [-0.037, -0.020]
+path check OK; duration 3.0 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 3.7 s, max joint speed 8.1 deg/s; final (0.3392, -0.0198, 0.219) theta=(-0.1, -179.9, 45.0) err 1.3 mm
+saved /home/robot/robt615-optimal-control/data/runs/20261126_035021_lqr_raw_val_lqrraw_e8_slow_circle: 3395 control ticks (period mean 25.4 ms, max 44.3 ms), 3493 frames; fault: None
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/track.py", line 550, in <module>
+    main()
+  File "/home/robot/robt615-optimal-control/scripts/track.py", line 515, in main
+    run_gui(ctl, vision, a)
+  File "/home/robot/robt615-optimal-control/scripts/track.py", line 439, in run_gui
+    k = cv2.waitKeyEx(30)
+        ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

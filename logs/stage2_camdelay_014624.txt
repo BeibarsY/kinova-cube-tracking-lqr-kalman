@@ -1,0 +1,37 @@
+ZED 49.0 fps
+arm state: ARMSTATE_SERVOING_READY
+start tool (0.2998, 0.0499, 0.3493)
+theta=(180.0, 0.0, -90) max|dq|=28.5 deg; path z [0.220, 0.349] x [0.300, 0.340] y [-0.020, 0.050]
+path check OK; duration 10.7 s, peak joint speed <= ~8.0 deg/s
+result: ACTION_END  elapsed 11.7 s, max joint speed 9.3 deg/s; final (0.3393, -0.0199, 0.2192) theta=(-0.2, 180.0, 90.0) err 1.1 mm
+template at (517, 325) from 241 localisation frames
+tracked 1994 frames, match score median 0.990, 6 below 0.8; image motion range u 117.8 px, v 83.6 px
+CAMERA DELAY (motion -> frame in Python): 13.3 ms  (x-half 16.7, y-half 15.2); detector 5.4 ms median; camera 45.3 fps
+Traceback (most recent call last):
+  File "/home/robot/robt615-optimal-control/scripts/stage2_camdelay.py", line 270, in <module>
+    main()
+  File "/home/robot/robt615-optimal-control/scripts/stage2_camdelay.py", line 261, in main
+    yaml.safe_dump({"motion_to_frame_s": round(d, 4), "x_half_s": round(dx_, 4), "y_half_s": round(dy_, 4),
+  File "/usr/lib/python3/dist-packages/yaml/__init__.py", line 269, in safe_dump
+    return dump_all([data], stream, Dumper=SafeDumper, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/yaml/__init__.py", line 241, in dump_all
+    dumper.represent(data)
+  File "/usr/lib/python3/dist-packages/yaml/representer.py", line 27, in represent
+    node = self.represent_data(data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/yaml/representer.py", line 48, in represent_data
+    node = self.yaml_representers[data_types[0]](self, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/yaml/representer.py", line 207, in represent_dict
+    return self.represent_mapping('tag:yaml.org,2002:map', data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/yaml/representer.py", line 118, in represent_mapping
+    node_value = self.represent_data(item_value)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/yaml/representer.py", line 58, in represent_data
+    node = self.yaml_representers[None](self, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/yaml/representer.py", line 231, in represent_undefined
+    raise RepresenterError("cannot represent an object", data)
+yaml.representer.RepresenterError: ('cannot represent an object', 0.0133)
